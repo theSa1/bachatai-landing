@@ -196,10 +196,10 @@ const App = () => {
           className="container mx-auto my-32 md:my-56 text-center px-5"
         >
           <h2 className="text-3xl md:text-5xl font-bold mb-4">
-            Meet BachatAI – Your AI Financial Coach
+            Meet Bachat AI – Your AI Financial Coach
           </h2>
           <p className="text-gray-400 mb-10 md:mb-14 max-w-4xl mx-auto text-base md:text-lg">
-            BachatAI reads your SMS/email transaction alerts (securely,
+            Bachat AI reads your SMS/email transaction alerts (securely,
             on-device), analyzes your spending, and gives you personalized
             challenges, nudges, and rewards to help you save smarter.
           </p>
@@ -360,7 +360,7 @@ const App = () => {
           className="container mx-auto my-32 md:my-56 text-center px-5"
         >
           <h2 className="text-3xl md:text-5xl font-bold mb-4">
-            Why BachatAI is Different
+            Why Bachat AI is Different
           </h2>
           <p className="text-gray-400 mb-10 md:mb-14 max-w-4xl mx-auto text-base md:text-lg">
             Making financial wellness engaging and rewarding
@@ -384,7 +384,7 @@ const App = () => {
                     You're on the list! 🎉
                   </h2>
                   <p className="text-base md:text-lg text-gray-200 mb-6">
-                    Thank you for joining! We'll notify you as soon as BachatAI
+                    Thank you for joining! We'll notify you as soon as Bachat AI
                     is ready.
                   </p>
                 </div>
@@ -394,7 +394,7 @@ const App = () => {
                     Join the Waitlist
                   </h2>
                   <p className="text-base md:text-lg text-gray-200 mb-6 md:mb-8 max-w-xl text-center">
-                    Be the first to experience BachatAI! Enter your email below
+                    Be the first to experience Bachat AI! Enter your email below
                     and get early access, updates, and exclusive rewards.
                   </p>
                   <form
